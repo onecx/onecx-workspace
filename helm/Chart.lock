@@ -4,7 +4,7 @@ dependencies:
   version: 0.4.0
 - name: onecx-workspace-svc
   repository: oci://ghcr.io/onecx/charts
-  version: 1.15.0-rc.12
+  version: 1.15.0-rc.13
 - name: onecx-workspace-bff
   repository: oci://ghcr.io/onecx/charts
   version: 1.15.0-rc.13
@@ -17,5 +17,5 @@ dependencies:
 - name: onecx-workspace-ui
   repository: oci://ghcr.io/onecx/charts
   version: 1.19.0-rc.11
-digest: sha256:e219f4d1ad621d47eb5db951a69e3de321398cec1d8b25b4c1124e69d4a80bc2
-generated: "2026-12-18T07:58:32.268004147Z"
+digest: sha256:52f9a5179158fa5f28b1a69392dc7c462b0462a49223c73526974e61f82db1d8
+generated: "2026-12-18T08:04:17.256692761Z"
