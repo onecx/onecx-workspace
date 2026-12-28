@@ -16,6 +16,6 @@ dependencies:
   version: 1.13.0-rc.14
 - name: onecx-workspace-ui
   repository: oci://ghcr.io/onecx/charts
-  version: 1.19.0-rc.19
-digest: sha256:d524987041be5a66b943d84b34ed622383d7160fbf54c1ce30cef24eea36b0b5
-generated: "2026-12-28T18:11:32.846815929Z"
+  version: 1.19.0-rc.20
+digest: sha256:723bfe0afea28ed1251e6b110f0861a511968d5fe9499001fe56c5bff4a49368
+generated: "2026-12-28T19:31:48.968549722Z"
